@@ -169,10 +169,15 @@ opacity: 0;
 visibility: hidden;
 }
 
-.menu--open .menu__backdrop {
+.menu--open .menu_backdrop {
   display: flex;
   visibility: visible;
   opacity: 1;
+}
+
+.menu--open  {
+  max-height: 100vh;
+  overflow-y: hidden;
 }
 
 .menu__links {
@@ -226,7 +231,7 @@ color: white;
 }
 
 header {
-  height: calc(100vh - 80px);
+  min-height: calc(100vh - 80px);
 }
 
 .header__container {
@@ -234,7 +239,6 @@ padding-top: 24px;
 width: 100%;
 max-width: 720px;
 margin: 0 auto;
-height: 100%;
 display: flex;
 flex-direction: column;
 justify-content: space-around;
@@ -480,6 +484,33 @@ MEDIA QUERIES
 
 /* 
 
+RESPONSIVENESS TABLETS
+
+*/
+
+@media (max-width: 768px) { 
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  button {
+    font-size: 18px;
+  }
+
+  .header__description {
+    padding: 0 24px;
+}
+
+.book {
+  width: 50%;
+}
+}
+/* 
+
 RESPONSIVENESS PHONES
 
 */
@@ -492,5 +523,12 @@ RESPONSIVENESS PHONES
   .btn_menu {
     display: block;
   }
-}
 
+  .highlight {
+  width: 100%;
+  }
+
+  .highlight:not(:last-child) {
+  margin-bottom: 24px;
+  }
+}
